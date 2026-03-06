@@ -1,5 +1,42 @@
 # 💫 About Me:
-👋 Hi, I’m Akshit Thakur<br><br>I am currently working as an MIS Executive at VKC Nuts Pvt. Ltd. (Nutraj) with 1.6 years of professional experience and 9 months of exposure in the retail and sales domain. I specialize in working with live business data, supporting management through data-driven insights and dashboards.<br><br>In my current role, I actively use Excel and Power BI to create interactive dashboards and reports based on management requirements, helping improve decision-making and operational efficiency.<br><br>Alongside my job, I am pursuing an MCA in Artificial Intelligence & Machine Learning from Lovely Professional University. I have hands-on experience in building projects using Power BI, SQL, Python, and Machine Learning, focusing on real-world business and analytical use cases.<br><br>🔹 Skills & Tools:<br><br>Advanced Excel<br><br>Power BI (Dashboarding & Data Modeling)<br><br>SQL (Data Analysis & Queries)<br><br>Python (Data Analysis & Automation)<br><br>Machine Learning (Academic & Practical Projects)<br><br>🔹 Interests:<br><br>Data Analytics & Business Intelligence<br><br>AI & Machine Learning Applications<br><br>Automating data workflows and insights
+<h2>👋 Hi, I’m Akshit Thakur</h2>
+
+<p>
+I am currently working as an <b>MIS Executive at VKC Nuts Pvt. Ltd. (Nutraj)</b> with <b>1.6 years of professional experience</b> in data reporting, analysis, and management support.
+</p>
+
+<p>
+I also have experience working with <b>Purple United Sales Ltd</b>, where I gained hands-on exposure in the <b>retail and sales sector</b>. In this role, I worked on <b>sales and inventory reporting, operational management, and data analysis</b>, helping the team understand store performance and business operations through data-driven reports.
+</p>
+
+<p>
+I specialize in working with <b>live business data</b>, supporting management through <b>data-driven insights and dashboards</b>.
+</p>
+
+<p>
+In my current role, I actively use <b>Excel</b> and <b>Power BI</b> to create <b>interactive dashboards and reports</b> based on management requirements, helping improve decision-making and operational efficiency.
+</p>
+
+<p>
+Alongside my job, I am pursuing an <b>MCA in Artificial Intelligence & Machine Learning from Lovely Professional University</b>. I have hands-on experience building projects using <b>Power BI, SQL, Python, and Machine Learning</b>, focusing on real-world business and analytical use cases.
+</p>
+
+<h3>🔹 Skills & Tools:</h3>
+<ul>
+<li>Advanced Excel</li>
+<li>Power BI (Dashboarding & Data Modeling)</li>
+<li>SQL (Data Analysis & Queries)</li>
+<li>Python (Data Analysis & Automation)</li>
+<li>Machine Learning (Academic & Practical Projects)</li>
+</ul>
+
+<h3>🔹 Interests:</h3>
+<ul>
+<li>Data Analytics & Business Intelligence</li>
+<li>AI & Machine Learning Applications</li>
+<li>Automating data workflows and insights</li>
+<li>Retail & Sales Data Analysis</li>
+</ul>
 
 
 ## 🌐 Socials:
